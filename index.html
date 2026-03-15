@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LunaCart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="storePage">
+<div class="topbar">
+<div class="brand">LunaCart</div>
+<div class="top-actions">
+<span>Fashion • Gadgets • Home</span>
+<button class="login-btn" onclick="openLogin()">Account Login</button>
+</div>
+</div>
+
+<section class="hero">
+<h1>Welcome to LunaCart</h1>
+<p>Discover premium products, trending collections, and special offers.</p>
+</section>
+
+<section class="section">
+<h2>Featured Products</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+<div class="card-body">
+<div class="card-title">Running Shoes</div>
+<div class="price">$89.00</div>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+<div class="card-body">
+<div class="card-title">Classic Watch</div>
+<div class="price">$120.00</div>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e">
+<div class="card-body">
+<div class="card-title">Wireless Headphones</div>
+<div class="price">$64.00</div>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+<div class="card-body">
+<div class="card-title">Premium Jacket</div>
+<div class="price">$99.00</div>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+</div>
+</section>
+</div>
+
+<div id="loginModal" class="overlay hidden">
+<div class="modal">
+<h3>Member Login</h3>
+<p>Sign in to access your private account area.</p>
+
+<input id="username" placeholder="Username">
+<input id="password" type="password" placeholder="Password">
+
+<button class="primary-btn" onclick="login()">Login</button>
+
+<div class="error" id="loginError"></div>
+</div>
+</div>
+
+<div id="chatPage" class="chat-wrap hidden">
+
+<div class="sidebar">
+<div class="sidebar-box">
+<strong>Private Room</strong><br>
+Hidden 2-person chat
+</div>
+
+<div class="sidebar-box">
+<strong>User:</strong><br>
+<span id="currentUser">Guest</span>
+</div>
+</div>
+
+<div class="chat-main">
+
+<div class="chat-header">
+<span>Private Chat</span>
+<button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<div id="messages" class="messages"></div>
+
+<div class="input-row">
+<input id="messageInput" placeholder="Type message..." onkeydown="if(event.key==='Enter') sendMessage()">
+<button class="primary-btn" onclick="sendMessage()">Send</button>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
